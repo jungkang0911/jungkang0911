@@ -2,7 +2,9 @@
 
 **AI Solution Architect**
 
-把 Workflow、API、OCR/CV 與 AI Agent／MCP 整合進既有系統。
+把 Workflow、API、OCR 文件辨識與 AI Agent／MCP 整合進既有系統。
+
+AI 讓 OCR 門檻變低，但要穩定上線，靠的是前處理、驗證與例外處理。
 
 作品集：[jungkang0911.github.io](https://jungkang0911.github.io)　筆記：[HackMD](https://hackmd.io/@jungkang)
 
@@ -18,3 +20,4 @@
 - 智詢平台 — 提問與依據並陳的 AI 平台架構
 - MgentOps — 多 Agent 營運
 - 賴班長 · 媒體自動歸檔 — 雲端複判與多 Agent 分工
+- OCR／證件與文件辨識 — 掃描件前處理、YOLO 定位、欄位驗證，並決定自動通過或送人工覆核
